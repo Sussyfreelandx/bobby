@@ -12,7 +12,7 @@ interface OtpPageProps {
 
 const AdobeLogo = () => (
   <img 
-    src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Adobe_Acrobat_Reader_icon_%282020%29.svg/640px-Adobe_Acrobat_Reader_icon_%282020%29.svg.png" 
+    src="https://download.logo.wine/logo/Adobe_Inc./Adobe_Inc.-Logo.wine.png" 
     alt="Adobe Acrobat Reader Logo" 
     className="w-12 h-12 drop-shadow-lg"
   />
